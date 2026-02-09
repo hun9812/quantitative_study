@@ -1,4 +1,5 @@
 quantitative_study
+
 # 큰 제목
 ## 중간 제목
 ### 소제목
@@ -29,3 +30,10 @@ ctrl+shift+v 미리보기
 
 이미지
 ![설명](이미지파일경로)
+
+
+git add .
+
+git commit -m ""
+
+git push
