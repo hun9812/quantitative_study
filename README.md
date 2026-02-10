@@ -1,4 +1,6 @@
 quantitative_study
+**Organized with the assistance of AI**
+
 
 # 큰 제목
 ## 중간 제목
